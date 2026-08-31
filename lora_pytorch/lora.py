@@ -41,7 +41,7 @@ class LoRA(nn.Module, Generic[ModuleType]):
         enabled: bool = True,
     ):
         super().__init__()
-        self.module = module.eval()
+        self.module = module
         self.lora_module = lora_module
         self.enabled = enabled and lora_module is not None
 
